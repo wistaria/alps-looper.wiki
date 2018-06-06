@@ -11,6 +11,5 @@ Welcome to the alps-looper wiki!
 * push
 * sh release.z xx.yy.zzで配布ファイルを作る
 * githubのリリースページを作成。配布ファイルを添付
-* README.mdのHistoryを更新
 * gh-pagesブランチのindex.htmlのHistoryを更新
 
